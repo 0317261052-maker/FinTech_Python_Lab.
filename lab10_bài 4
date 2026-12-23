@@ -1,0 +1,9 @@
+# Bài 4: Thống kê Tần suất Giao dịch (Transaction Frequency)
+transactions = ["DEPOSIT", "WITHDRAW", "TRANSFER", "DEPOSIT", "FEE", "TRANSFER", "DEPOSIT"]
+result = {}
+for x in transactions:
+    if x in result:
+        result[x] += 1
+    else:
+        result[x] = 1
+print(result)
